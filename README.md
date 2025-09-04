@@ -42,5 +42,3 @@ The script will run each repair tool in order. This may take 10–20 minutes dep
 Your PC will automatically restart after completion.
 
 ---
-
-## 📂 File Structure
